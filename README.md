@@ -65,7 +65,7 @@ Every one is built end-to-end — no mockups. Open the demo, read the source, or
 | **[Self-Healing Playwright](https://github.com/TarunBabbar/SelfHealingPlaywrightFramework)** | GPT-4 powered locator healing — automatically repairs broken selectors when the UI changes |
 | **[qa-multiple-agents-open-ai](https://github.com/TarunBabbar/qa-multiple-agents-open-ai)** | QA automation driven by a multi-agent workflow |
 | **[QAMultiAgentAssistant](https://github.com/TarunBabbar/QAMultiAgentAssistant)** | Multi-agent assistant for generating and automating test cases |
-| **[AITester3x](https://github.com/TarunBabbar/AITester3x)** | The AI Tester Blueprint 3x hackathon pipeline — [live](https://jiraqapipeline.vercel.app) |
+| **[AITester3x](https://github.com/TarunBabbar/AITester3x)** | The AI Tester Blueprint 3x hackathon pipeline |
 
 Plus Selenium, Appium and C#/.NET suites, API automation and agent experiments →
 [**20+ repos on GitHub**](https://github.com/TarunBabbar).
